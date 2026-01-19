@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rootstock Kit CLI - Neo-Brutalist AI Developer Tool</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0d59f2",
+                        "background-light": "#f5f6f8",
+                        "background-dark": "#101622",
+                        "neo-yellow": "#facc15",
+                        "neo-orange": "#fb923c",
+                        "neo-green": "#4ade80",
+                        "neo-pink": "#f472b6"
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    boxShadow: {
+                        'brutal': '8px 8px 0px 0px rgba(0,0,0,1)',
+                        'brutal-sm': '4px 4px 0px 0px rgba(0,0,0,1)',
+                        'brutal-blue': '8px 8px 0px 0px #0d59f2',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        .neo-border {
+            border: 4px solid black;
+        }
+        .grid-pattern {
+            background-image: radial-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-black dark:text-white overflow-x-hidden grid-pattern">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 bg-background-light dark:bg-background-dark border-b-4 border-black px-6 py-4">
+<div class="max-w-7xl mx-auto flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="neo-border bg-primary p-1 shadow-brutal-sm">
+<svg class="size-8 text-white" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 0.757355L47.2426 24L24 47.2426L0.757355 24L24 0.757355ZM21 35.7574V12.2426L9.24264 24L21 35.7574Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-2xl font-black tracking-tighter uppercase">Rootstock Kit</h2>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-sm font-bold uppercase hover:underline decoration-4 decoration-primary underline-offset-4" href="#">Docs</a>
+<a class="text-sm font-bold uppercase hover:underline decoration-4 decoration-neo-orange underline-offset-4" href="#">GitHub</a>
+<a class="text-sm font-bold uppercase hover:underline decoration-4 decoration-neo-yellow underline-offset-4" href="#">Agents</a>
+<a class="text-sm font-bold uppercase hover:underline decoration-4 decoration-neo-green underline-offset-4" href="#">Commands</a>
+</nav>
+<button class="neo-border bg-primary text-white px-6 py-2 font-black uppercase shadow-brutal-sm active:translate-x-1 active:translate-y-1 active:shadow-none transition-all">
+                Get Started
+            </button>
+</div>
+</header>
+<!-- HeroSection -->
+<section class="relative pt-20 pb-32 px-6">
+<div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-16">
+<div class="flex-1 space-y-8">
+<div class="inline-block neo-border bg-neo-yellow px-4 py-1 text-black font-black uppercase text-sm shadow-brutal-sm mb-4">
+                    AI-Powered CLI for RSK
+                </div>
+<h1 class="text-6xl md:text-8xl font-black leading-[0.9] tracking-tighter uppercase">
+                    Build Rootstock <br/> <span class="text-primary italic">dApps</span> with <span class="underline decoration-8 decoration-neo-orange">Claude</span>
+</h1>
+<p class="text-xl md:text-2xl font-medium max-w-xl leading-relaxed">
+                    Harness the power of 4 specialized AI agents to plan, code, and deploy on the world's most secure smart contract platform.
+                </p>
+<div class="flex flex-wrap gap-6 pt-4">
+<button class="neo-border bg-neo-green text-black px-8 py-4 text-xl font-black uppercase shadow-brutal active:translate-x-2 active:translate-y-2 active:shadow-none transition-all">
+                        Install Now
+                    </button>
+<button class="neo-border bg-white text-black px-8 py-4 text-xl font-black uppercase shadow-brutal active:translate-x-2 active:translate-y-2 active:shadow-none transition-all">
+                        Watch Demo
+                    </button>
+</div>
+</div>
+<div class="flex-1 w-full max-w-2xl">
+<div class="neo-border bg-black shadow-brutal overflow-hidden">
+<div class="bg-gray-800 px-4 py-2 flex items-center gap-2 border-b-4 border-black">
+<div class="size-3 rounded-full bg-red-500 border border-black"></div>
+<div class="size-3 rounded-full bg-yellow-500 border border-black"></div>
+<div class="size-3 rounded-full bg-green-500 border border-black"></div>
+<div class="ml-4 text-xs font-mono text-gray-400">rootstock-kit — zsh</div>
+</div>
+<div class="p-6 font-mono text-lg space-y-2 text-neo-green">
+<p><span class="text-neo-pink">➜</span> <span class="text-white">rootstock-kit</span> /plan</p>
+<p class="text-gray-400 italic"># Claude PM is analyzing your dApp request...</p>
+<p class="text-neo-yellow">? What are we building today?</p>
+<p class="text-white">"A decentralized lending protocol for BTC-backed stablecoins"</p>
+<p class="pt-4 text-neo-orange">Building technical specs &amp; architecture...</p>
+<div class="h-1 bg-neo-green w-3/4 animate-pulse mt-4"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SectionHeader Agents -->
+<div class="max-w-7xl mx-auto px-6 mb-12">
+<h2 class="text-4xl md:text-6xl font-black uppercase tracking-tighter inline-block bg-white text-black px-6 py-2 neo-border shadow-brutal">
+            Meet Your AI Squad
+        </h2>
+</div>
+<!-- ImageGrid (AI Agents) -->
+<section class="max-w-7xl mx-auto px-6 mb-32">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- PM -->
+<div class="neo-border bg-neo-yellow p-6 shadow-brutal group hover:-translate-y-2 transition-transform">
+<div class="w-full aspect-square bg-white neo-border mb-6 flex items-center justify-center overflow-hidden">
+<img alt="Futuristic AI Product Manager character with sunglasses" class="object-cover w-full h-full" data-alt="Futuristic AI Product Manager character illustration" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9CaMPOdmABleIIKDzItEOKUO3t7ol9XkYFYrBij-TTyeYfx1VjGp7q-rwVxfqNjoMaMxADDLmZ4bbcY-0Vx5wvdAVd3Yd5vlxRe2QHIwCLJaWn_hMrtWQRHdADrlW3fF7l17rJlnuXEdt_pe84cW9BldcVzhm0zlVAYcoHO_FXYK9GrqeYflTYk86iXa_A8uTPHZ4a_y7NKL2sCWKY07I-Dxy3oNNijc_LX038CSnWM8zD4AUnDNvC7lQ1JvUQ9hWi4zK41IXHvHS"/>
+</div>
+<h3 class="text-2xl font-black uppercase mb-2">Product Manager</h3>
+<p class="font-bold leading-tight">Defining technical specs, tokenomics, and project scope before a single line is written.</p>
+<div class="mt-4 text-xs font-mono bg-black text-white p-2 neo-border">/plan</div>
+</div>
+<!-- Dev -->
+<div class="neo-border bg-neo-orange p-6 shadow-brutal group hover:-translate-y-2 transition-transform">
+<div class="w-full aspect-square bg-white neo-border mb-6 flex items-center justify-center overflow-hidden">
+<img alt="AI Developer with neon coding matrix background" class="object-cover w-full h-full" data-alt="AI Smart Contract Developer character illustration" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCR5Hpndvdo7sI7EsyWTSQvSs3VmD0dBUp_3HfEg1ghNLWpiY9YKpCAZLZ4TeFSfgHIRC7S_YsW6DsXFkyAkgJVF3ss9LcWqisbLVDRSPLr_Gf18YQfPPDeAMvGJJWQewplZa_bMUIZ52lRX3RQrto_zVVOXRyc8Rk4rTw5Vnt_3zf3MIrECfVBkOhECJNWmRaz6s2rkykqkLekeXMgnWyYgyWivAIxFtEYuCtlg9jMOYfqttX6LX6RZhBZ09TDGi9qIBu0J_GaSV21"/>
+</div>
+<h3 class="text-2xl font-black uppercase mb-2">Solidity Dev</h3>
+<p class="font-bold leading-tight">Writing high-performance, secure smart contracts for the Rootstock EVM.</p>
+<div class="mt-4 text-xs font-mono bg-black text-white p-2 neo-border">/cook solidity</div>
+</div>
+<!-- FE -->
+<div class="neo-border bg-neo-pink p-6 shadow-brutal group hover:-translate-y-2 transition-transform">
+<div class="w-full aspect-square bg-white neo-border mb-6 flex items-center justify-center overflow-hidden">
+<img alt="Cyberpunk UI designer with glowing interface" class="object-cover w-full h-full" data-alt="AI Front End Developer character illustration" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfWQvyaR9CYrbUYEIjZYuKErw9HnRuMZwDnWvvTA68wbzHdNM4_Vjtupu9tQPwW5BLsvaQ1dK42ENK4hpNGvznzBXDiJ6QH2uTmYHe1dzobFZ1bcm5w-hbTmOtBcXAJGF3Pmk6pBNu-ODulPM3uYIHtS1L8vU_KSYrUKCI0gcZjFqoKZ-PjMZGNp3JvGJzJzex3y_990S0h6Sc2yUMRXVHDn4flfslaIJwc7Y19NrvV8ya1xTOnMbK0l38_1BNVnW_El1wvcSYWS9N"/>
+</div>
+<h3 class="text-2xl font-black uppercase mb-2">Frontend Dev</h3>
+<p class="font-bold leading-tight">Crafting React interfaces and integrating Ethers.js for seamless user experiences.</p>
+<div class="mt-4 text-xs font-mono bg-black text-white p-2 neo-border">/cook react</div>
+</div>
+<!-- Tester -->
+<div class="neo-border bg-neo-green p-6 shadow-brutal group hover:-translate-y-2 transition-transform">
+<div class="w-full aspect-square bg-white neo-border mb-6 flex items-center justify-center overflow-hidden">
+<img alt="Robot eye inspecting code vulnerabilities" class="object-cover w-full h-full" data-alt="AI Security Tester character illustration" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFSEQ1IQpqlJ9DcqCwDUpMQuZo9wOxQifpdOKaFyIEQdzODbsavuqmaQRcB1GX2QG8Jg0DX7kfMF0Dq0LQLfiM83bFOOCDx2iA6ZdOuqq-TS-5jmtNp2ESi-6MkWll5sCoUU3nYC0haMinjnwTXJezlghV6ZSS_5vholC21xRSTd4PWPn1nVBpaBYe8kKiWYJ7-YqN7dNFtEVRkJ8WXHy34feMG0vws8J1yXHhozwBdcnH6cW_x6GRyMYM3fmkQI19-f4x5qsYsqTh"/>
+</div>
+<h3 class="text-2xl font-black uppercase mb-2">QA Tester</h3>
+<p class="font-bold leading-tight">Fuzz testing, security auditing, and edge-case simulation for your dApp.</p>
+<div class="mt-4 text-xs font-mono bg-black text-white p-2 neo-border">/test</div>
+</div>
+</div>
+</section>
+<!-- Workflow Section -->
+<section class="bg-primary py-24 px-6 border-y-4 border-black">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 gap-8">
+<div class="text-white">
+<h2 class="text-5xl md:text-7xl font-black uppercase tracking-tighter">The Workflow</h2>
+<p class="text-2xl font-bold max-w-lg mt-4 text-neo-yellow">6 Commands to go from zero to mainnet.</p>
+</div>
+<div class="neo-border bg-black text-white px-6 py-4 shadow-brutal font-mono">
+                    npm install -g @rootstock/kit
+                </div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+<!-- Command 1 -->
+<div class="neo-border bg-white text-black p-8 shadow-brutal">
+<div class="flex items-center gap-4 mb-4">
+<span class="text-3xl font-black text-primary">01</span>
+<h4 class="text-2xl font-black font-mono">/plan</h4>
+</div>
+<p class="font-bold text-lg">AI-led requirements gathering. Claude writes your Product Requirement Document (PRD).</p>
+</div>
+<!-- Command 2 -->
+<div class="neo-border bg-white text-black p-8 shadow-brutal">
+<div class="flex items-center gap-4 mb-4">
+<span class="text-3xl font-black text-neo-orange">02</span>
+<h4 class="text-2xl font-black font-mono">/cook</h4>
+</div>
+<p class="font-bold text-lg">The engine room. Generates smart contracts, UI components, and deployment scripts.</p>
+</div>
+<!-- Command 3 -->
+<div class="neo-border bg-white text-black p-8 shadow-brutal">
+<div class="flex items-center gap-4 mb-4">
+<span class="text-3xl font-black text-neo-green">03</span>
+<h4 class="text-2xl font-black font-mono">/test</h4>
+</div>
+<p class="font-bold text-lg">Runs Hardhat/Foundry suites and generates AI-enhanced coverage reports.</p>
+</div>
+<!-- Command 4 -->
+<div class="neo-border bg-white text-black p-8 shadow-brutal">
+<div class="flex items-center gap-4 mb-4">
+<span class="text-3xl font-black text-neo-pink">04</span>
+<h4 class="text-2xl font-black font-mono">/review</h4>
+</div>
+<p class="font-bold text-lg">Automated code review for gas optimization and vulnerability patterns.</p>
+</div>
+<!-- Command 5 -->
+<div class="neo-border bg-white text-black p-8 shadow-brutal">
+<div class="flex items-center gap-4 mb-4">
+<span class="text-3xl font-black text-primary">05</span>
+<h4 class="text-2xl font-black font-mono">/deploy-full</h4>
+</div>
+<p class="font-bold text-lg">Push to Rootstock Testnet or Mainnet. Automatic verification on Explorer.</p>
+</div>
+<!-- Command 6 -->
+<div class="neo-border bg-white text-black p-8 shadow-brutal">
+<div class="flex items-center gap-4 mb-4">
+<span class="text-3xl font-black text-neo-yellow">06</span>
+<h4 class="text-2xl font-black font-mono">/watzup</h4>
+</div>
+<p class="font-bold text-lg">Real-time monitoring of your deployed contracts. AI alerts for suspicious activity.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-black text-white py-16 px-6">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-12">
+<div class="space-y-4 text-center md:text-left">
+<div class="flex items-center gap-3 justify-center md:justify-start">
+<div class="neo-border border-white bg-primary p-1">
+<svg class="size-6 text-white" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 0.757355L47.2426 24L24 47.2426L0.757355 24L24 0.757355ZM21 35.7574V12.2426L9.24264 24L21 35.7574Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-2xl font-black tracking-tighter uppercase">Rootstock Kit</h2>
+</div>
+<p class="max-w-xs font-medium text-gray-400">The first AI agent framework built specifically for the Bitcoin Sidechain ecosystem.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-12">
+<div class="space-y-4">
+<h5 class="font-black uppercase text-neo-yellow">Links</h5>
+<ul class="space-y-2 font-bold uppercase text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">Documentation</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">GitHub Repository</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">RSK Explorer</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h5 class="font-black uppercase text-neo-orange">Community</h5>
+<ul class="space-y-2 font-bold uppercase text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">Discord Server</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">X / Twitter</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Forum</a></li>
+</ul>
+</div>
+</div>
+<div class="neo-border border-white p-6 bg-background-dark max-w-xs w-full text-center">
+<p class="font-black mb-4 uppercase">Ready to ship?</p>
+<button class="w-full neo-border border-white bg-neo-green text-black px-4 py-2 font-black uppercase shadow-[4px_4px_0px_0px_white] active:translate-x-1 active:translate-y-1 active:shadow-none transition-all">
+                    Launch App
+                </button>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-16 pt-8 border-t border-gray-800 text-center text-xs font-mono text-gray-500 uppercase tracking-widest">
+            © 2024 Rootstock Foundation. Powered by Claude 3.5 Sonnet.
+        </div>
+</footer>
+</body></html>
